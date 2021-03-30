@@ -1,5 +1,6 @@
 # Caso d'uso 1: configurazione di un sistema
 
+
 ## Scenario di successo principale
 L'utente accede al sito e si trova davanti a due possibilità: scegliere manualmente i componenti oppure scegliere un preassemblato preconfigurato in base alle sue necessità(prezzo, workstation, gaming e casa) e successivamente modificabile. L'utente sceglie di assemblarsi il computer; a questo punto seleziona la famiglia di processori(AMD o INTEL)e configura di conseguenza la macchina con componenti compatibili e il sistema conferma la validità della configurazione.
 
