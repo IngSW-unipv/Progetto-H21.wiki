@@ -1,25 +1,28 @@
-# Caso d'uso 1
+# Configurazione di un sistema
 
 ## Scenario di successo principale
-L'utente accede al sito e si trova davanti a due possibilità: scegliere manualmente i componenti oppure scegliere un preassemblato preconfigurato in base alle sue necessità(prezzo, workstation, gaming e casa) e successivamente modificabile.
- 
-1. L'utente sceglie di assemblarsi il computer; a questo punto seleziona la famiglia di processori(AMD o INTEL)e configura di conseguenza la macchina con componenti compatibili e il sistema conferma la validità della configurazione.
-
-2. L'utente sceglie il preassemblato preconfigurato impostando un budget e l'utilizzo finale(workstation, gaming, casa). A questo punto l'utente acquista la configurazione così com'è.
+L'utente accede al sito e si trova davanti a due possibilità: scegliere manualmente i componenti oppure scegliere un preassemblato preconfigurato in base alle sue necessità(prezzo, workstation, gaming e casa) e successivamente modificabile. L'utente sceglie di assemblarsi il computer; a questo punto seleziona la famiglia di processori(AMD o INTEL)e configura di conseguenza la macchina con componenti compatibili e il sistema conferma la validità della configurazione.
 
 ## Scenari alternativi
 
-1.1 Alla fine della scelta, il sistema segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
+1. Alla fine della scelta, il sistema segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
-2.1 Se l'utente decide di modificare la configurazione, il sistema controlla e conferma la validità della configurazione.
-
-2.2 (come 1.1)
-
-
-
-# Caso d'uso 2
+# Acquisto di un preassemblato
 
 ## Scenario di successo principale
+
+L'utente accede al sito e si trova davanti a due possibilità: scegliere manualmente i componenti oppure scegliere un preassemblato preconfigurato in base alle sue necessità(prezzo, workstation, gaming e casa) e successivamente modificabile. L'utente sceglie il preassemblato preconfigurato impostando un budget e l'utilizzo finale(workstation, gaming, casa). A questo punto l'utente acquista la configurazione così com'è.
+
+## Scenari alternativi
+
+1. Se l'utente decide di modificare la configurazione, il sistema controlla e conferma la validità della configurazione.
+
+2. Alla fine della scelta, il sistema segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
+
+# Operazione su DB
+
+## Scenario di successo principale
+
 Il gestore del DB modifica (aggiungere, eliminare o effettua altre operazioni) i componenti inseriti.
 
 ## Scenari alternativi
