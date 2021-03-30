@@ -1,4 +1,4 @@
-# Caso d'uso 1: configurazione di un sistema
+# Caso d'uso 1: configurazione di un PC
 
 * **Scopo**: assemblaggio di un PC in modo autonomo
 * **Attore primario**: utente
