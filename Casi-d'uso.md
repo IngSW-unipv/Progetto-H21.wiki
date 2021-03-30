@@ -3,7 +3,7 @@
 * **Scopo**: Assemblaggio di un PC in modo autonomo
 * **Attore primario**: Utente
 * **Stakeholders e interessi**:
-  *  **Utente**: assemblare un PC con la tecnologia più attuale disponibile ed in modo tale che ogni componente sia compatibile con gli altri.
+  *  **Utente**: assemblare un PC che soddisfi le sue esigenze e spendendo il meno possibile
 * **Precondizioni**: l’utente accede al sito
 * **Successo**: l’utente assembla il PC da lui desiderato in modo efficiente, facile e veloce.
 
@@ -31,7 +31,7 @@ Alla fine della scelta, il software segnala delle incongruenze nel setup e sugge
 * **Scopo**: scelta di un PC preassemblato con possibilità di modifica dei componenti.
 * **Attore primario**: utente
 * **Stakeholders e interessi**:
-  *  **Utente**: selezione di un PC preassemblato in base al prezzo e all’utilizzo finale (casa, workstation, gaming)
+  *  **Utente**: selezionare di un PC preassemblato che soddisfi le sue esigenze e spendendo il meno possibile
 * **Precondizioni**: l’utente accede al sito
 * **Successo**: l’utente seleziona il miglior PC secondo le sue preferenze di budget e di utilizzo con la possibilità di fare modifiche.
 
