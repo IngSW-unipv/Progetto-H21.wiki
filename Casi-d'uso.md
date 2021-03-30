@@ -20,7 +20,7 @@
 10. L’utente seleziona il sistema operativo da installare.
 11. L’utente conferma le scelte effettuate.
 12. Il software verifica la compatibilità tra i componenti scelti.
-13. Il software convalida la configurazione scelta.
+13. Il software convalida la configurazione scelta e mostra il prezzo finale.
 
 ## Scenari alternativi
 ### Configurazione non compatibile
