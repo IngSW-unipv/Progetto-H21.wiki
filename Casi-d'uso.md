@@ -20,7 +20,7 @@ L'utente accede al sito e si trova davanti a due possibilità: scegliere manualm
 # Caso d'uso 2
 
 ## Scenario di successo principale
-Il gestore del DB modifica(aggiungere, eliminare, cambiare qualcosa) le componenti inserite.
+Il gestore del DB modifica (aggiungere, eliminare o effettua altre operazioni) i componenti inseriti.
 
 ## Scenari alternativi
 
