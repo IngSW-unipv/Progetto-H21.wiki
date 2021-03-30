@@ -1,6 +1,7 @@
 # Caso d'uso 1: configurazione di un PC
 
 * **Scopo**: assemblaggio di un PC in modo autonomo
+* **Livello**: Obiettivo dell'utente
 * **Attore primario**: utente
 * **Stakeholders e interessi**:
   *  **Utente**: assemblare un PC che soddisfi le sue esigenze e in modo tale che ogni componente sia compatibile con gli altri.
@@ -26,9 +27,15 @@
 ### Configurazione non compatibile
 Alla fine della scelta, il software segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
+* **Requisiti speciali**:...
+* **Varianti tecnologiche e dei dati**:...
+* **Frequenza di ripetizione**:...
+* **Varie**:...
+
 # Caso d'uso 2: scelta di un PC preassemblato
 
 * **Scopo**: scelta di un PC preassemblato con possibilità di modifica dei componenti.
+* **Livello**: Obiettivo dell'utente
 * **Attore primario**: utente
 * **Stakeholders e interessi**:
   *  **Utente**: selezionare di un PC preassemblato che soddisfi le sue esigenze e spendendo il meno possibile
@@ -47,9 +54,15 @@ Alla fine della scelta, il software segnala delle incongruenze nel setup e sugge
 ### Utente che decide di modificare la configurazione
 Il sistema controlla e conferma la validità della configurazione. In caso di incongruenze nel setup, questo suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
+* **Requisiti speciali**:...
+* **Varianti tecnologiche e dei dati**:...
+* **Frequenza di ripetizione**:...
+* **Varie**:...
+
 # Caso d'uso 3: operazione su DB
 
 * **Scopo**: modifica del DB da parte del gestore del sito.
+* **Livello**: Obiettivo del gestore
 * **Attore primario**: gestore
 * **Stakeholders e interessi**:
   *  **Gestore**: aggiornare in modo semplice il DB modificando i componenti (aggiungere, rimuovere, modificare).
@@ -66,3 +79,7 @@ Il sistema controlla e conferma la validità della configurazione. In caso di in
 ### Problemi con le operazioni
 In caso di problemi, il software segnala la presenza di malfunzionamenti
 
+* **Requisiti speciali**:...
+* **Varianti tecnologiche e dei dati**:...
+* **Frequenza di ripetizione**:...
+* **Varie**:...
