@@ -1,7 +1,7 @@
 # Caso d'uso 1: configurazione di un sistema
 
-* **Scopo**: Assemblaggio di un PC in modo autonomo
-* **Attore primario**: Utente
+* **Scopo**: assemblaggio di un PC in modo autonomo
+* **Attore primario**: utente
 * **Stakeholders e interessi**:
   *  **Utente**: assemblare un PC che soddisfi le sue esigenze e in modo tale che ogni componente sia compatibile con gli altri.
 * **Precondizioni**: l’utente accede al sito
@@ -9,17 +9,17 @@
 
 ## Scenario di successo principale
 1. L’utente sceglie il tipo di processore (AMD, Intel).
-2. L’utente seleziona la CPU disponibile.
-// 3. L’utente seleziona il tipo di CPU cooler. #spostare
-4. L’utente seleziona il case.
-5. L’utente seleziona la scheda madre.
-6. L’utente seleziona i banchi di RAM.
-7. L’utente seleziona le schede grafiche.
-8. L’utente seleziona il tipo di storage (massimo 2).
+2. L’utente seleziona la CPU disponibile; da questo momento in avanti, il software aggiornerà il prezzo totale dopo ogni scelta.
+3. L’utente seleziona il case.
+4. L’utente seleziona la scheda madre.
+5. L’utente seleziona i banchi di RAM.
+6. L’utente seleziona le schede grafiche.
+7. L’utente seleziona il tipo di storage (massimo 2).
+8. L’utente seleziona il tipo di CPU cooler.
 9. L’utente seleziona l’alimentatore
 10. L’utente seleziona il sistema operativo da installare.
 11. L’utente conferma le scelte effettuate.
-12. Il software verifica la compatibilità tra i componenti scelti. (il software ad ogni step deve anche calcolare e mostrare il prezzo)
+12. Il software verifica la compatibilità tra i componenti scelti.
 13. Il software convalida la configurazione scelta.
 
 ## Scenari alternativi
@@ -38,7 +38,7 @@ Alla fine della scelta, il software segnala delle incongruenze nel setup e sugge
 ## Scenario di successo principale
 
 1. L’utente indica il budget.
-2. L’utente indica l’utilizzo finale del PC (Casa, Workstation, Gaming).
+2. L’utente indica l’utilizzo finale del PC (casa, workstation, gaming).
 3. L’algoritmo seleziona le migliori configurazioni disponibili.
 4. Il software visualizza le migliori scelte.
 5. L’utente sceglie la configurazione che preferisce.
