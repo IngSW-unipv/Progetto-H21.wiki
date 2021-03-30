@@ -26,25 +26,43 @@
 ### Configurazione non compatibile
 Alla fine della scelta, il software segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
-# Caso d'uso 2: acquisto di un preassemblato
+# Caso d'uso 2: scelta di un PC preassemblato
+
+* **Scopo**: scelta di un PC preassemblato con possibilità di modifica dei componenti.
+* **Attore primario**: utente
+* **Stakeholders e interessi**:
+  *  **Utente**: selezione di un PC preassemblato in base al prezzo e all’utilizzo finale (casa, workstation, gaming)
+* **Precondizioni**: l’utente accede al sito
+* **Successo**: l’utente seleziona il miglior PC secondo le sue preferenze di budget e di utilizzo con la possibilità di fare modifiche.
 
 ## Scenario di successo principale
 
-L'utente accede al sito e si trova davanti a due possibilità: scegliere manualmente i componenti oppure scegliere un preassemblato preconfigurato in base alle sue necessità(prezzo, workstation, gaming e casa) e successivamente modificabile. L'utente sceglie il preassemblato preconfigurato impostando un budget e l'utilizzo finale(workstation, gaming, casa). A questo punto l'utente acquista la configurazione così com'è.
+1. L’utente indica il budget.
+2. L’utente indica l’utilizzo finale del PC (Casa, Workstation, Gaming).
+3. L’algoritmo seleziona le migliori configurazioni disponibili.
+4. Il software visualizza le migliori scelte.
+5. L’utente sceglie la configurazione che preferisce.
 
 ## Scenari alternativi
-
-1. Se l'utente decide di modificare la configurazione, il sistema controlla e conferma la validità della configurazione.
-
-2. Alla fine della scelta, il sistema segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
+### Utente che decide di modificare la configurazione
+Il sistema controlla e conferma la validità della configurazione. In caso di incongruenze nel setup, questo suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
 # Caso d'uso 3: operazione su DB
 
+* **Scopo**: modifica del DB da parte del gestore del sito.
+* **Attore primario**: gestore
+* **Stakeholders e interessi**:
+  *  **Gestore**: aggiornare in modo semplice il DB modificando i componenti (aggiungere, rimuovere, modificare).
+* **Precondizioni**: il gestore accede al DB
+* **Successo**: il gestore porta a compimento tutte le modifiche da lui volute.
+
 ## Scenario di successo principale
 
-Il gestore del DB modifica (aggiungere, eliminare o effettua altre operazioni) i componenti inseriti.
+1. Il gestore inserisce le modifiche.
+2. Il software del DB controlla la validità.
+3. Le modifiche sono accettate ed eseguite.
 
 ## Scenari alternativi
-
-1. In caso di problemi il DB segnala la presenza di malfunzionamenti.
+### Problemi con le operazioni
+In caso di problemi, il software segnala la presenza di malfunzionamenti
 
