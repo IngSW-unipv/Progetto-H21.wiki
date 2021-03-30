@@ -1,11 +1,11 @@
 # Caso d'uso 1: configurazione di un sistema
 
-**Scopo**: Assemblaggio di un PC in modo autonomo
-**Attore primario**: Utente
-**Stakeholders e interessi**:
-* **Utente**: assemblare un PC con la tecnologia più attuale disponibile ed in modo tale che ogni componente sia compatibile con gli altri.
-**Precondizioni**: l’utente accede al sito
-**Successo**: l’utente assembla il PC da lui desiderato in modo efficiente, facile e veloce.
+* **Scopo**: Assemblaggio di un PC in modo autonomo
+* **Attore primario**: Utente
+* **Stakeholders e interessi**:
+** **Utente**: assemblare un PC con la tecnologia più attuale disponibile ed in modo tale che ogni componente sia compatibile con gli altri.
+* **Precondizioni**: l’utente accede al sito
+* **Successo**: l’utente assembla il PC da lui desiderato in modo efficiente, facile e veloce.
 
 ## Scenario di successo principale
 1. L’utente sceglie il tipo di processore (AMD, Intel).
