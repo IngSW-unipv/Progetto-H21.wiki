@@ -1,2 +1,2 @@
 # Sistema per la configurazione di computer
-Questo progetto consiste in un sistema basato su piattaforma web che permette ad utenti di qualsiasi livello di configurare PC preassemblati in base alle loro esigenze personali in modo semplice e veloce; garantendo la perfetta compatibilità tra le componenti scelte e suggerendo soluzioni ad eventuali problemi.
+Questo progetto consiste in un sistema basato su piattaforma web che permette ad utenti di qualsiasi livello di configurare PC o acquistare preassemblati in base alle loro esigenze personali in modo semplice e veloce; garantendo la perfetta compatibilità tra le componenti scelte e suggerendo soluzioni ad eventuali problemi.
