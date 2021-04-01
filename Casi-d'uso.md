@@ -79,9 +79,11 @@ Ogni volta che un utente vuole accedere al servizio.
 
 ## Scenario di successo principale
 
-1. Il gestore inserisce le modifiche.
-2. Il software del DB controlla la validità.
-3. Le modifiche sono accettate ed eseguite.
+1. Il gestore accede all'area riservata
+2. Il gestore inserisce le credenziali
+3. Il gestore inserisce le modifiche.
+4. Il software del DB controlla la validità.
+5. Le modifiche sono accettate ed eseguite.
 
 ## Scenari alternativi
 ### Problemi con le operazioni
