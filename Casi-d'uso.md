@@ -29,7 +29,11 @@ Alla fine della scelta, il software segnala delle incongruenze nel setup e sugge
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
+La piattaforma deve essere accessibile dai moderni browser.
+
 ## Frequenza di ripetizione
+Ogni volta che un utente vuole accedere al servizio.
+
 ## Varie
 
 # Caso d'uso 2: scelta di un PC preassemblato
@@ -56,7 +60,11 @@ Il sistema controlla e conferma la validità della configurazione. In caso di in
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
+La piattaforma deve essere accessibile dai moderni browser.
+
 ## Frequenza di ripetizione
+Ogni volta che un utente vuole accedere al servizio.
+
 ## Varie
 
 # Caso d'uso 3: operazione su DB
@@ -81,5 +89,9 @@ In caso di problemi, il software segnala la presenza di malfunzionamenti
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
+La piattaforma deve essere accessibile dai moderni browser.
+
 ## Frequenza di ripetizione
+Ogni volta che il gestore deve effettuare manutenzione del DB o manipolazione dei dati.
+
 ## Varie
