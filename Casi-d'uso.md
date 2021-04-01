@@ -27,10 +27,10 @@
 ### Configurazione non compatibile
 Alla fine della scelta, il software segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
-* **Requisiti speciali**:...
-* **Varianti tecnologiche e dei dati**:...
-* **Frequenza di ripetizione**:...
-* **Varie**:...
+## Requisiti speciali
+## Varianti tecnologiche e dei dati
+## Frequenza di ripetizione
+## Varie
 
 # Caso d'uso 2: scelta di un PC preassemblato
 
@@ -54,10 +54,10 @@ Alla fine della scelta, il software segnala delle incongruenze nel setup e sugge
 ### Utente che decide di modificare la configurazione
 Il sistema controlla e conferma la validità della configurazione. In caso di incongruenze nel setup, questo suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
-* **Requisiti speciali**:...
-* **Varianti tecnologiche e dei dati**:...
-* **Frequenza di ripetizione**:...
-* **Varie**:...
+## Requisiti speciali
+## Varianti tecnologiche e dei dati
+## Frequenza di ripetizione
+## Varie
 
 # Caso d'uso 3: operazione su DB
 
@@ -79,7 +79,7 @@ Il sistema controlla e conferma la validità della configurazione. In caso di in
 ### Problemi con le operazioni
 In caso di problemi, il software segnala la presenza di malfunzionamenti
 
-* **Requisiti speciali**:...
-* **Varianti tecnologiche e dei dati**:...
-* **Frequenza di ripetizione**:...
-* **Varie**:...
+## Requisiti speciali
+## Varianti tecnologiche e dei dati
+## Frequenza di ripetizione
+## Varie
