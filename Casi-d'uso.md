@@ -89,7 +89,7 @@ In caso di problemi, il software segnala la presenza di malfunzionamenti
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
-La base dati dovrà essere accessibile tramite una maschera che verrà definita.
+La base dati dovrà essere accessibile tramite una maschera web, non accessibile dagli utenti del sito.
 
 ## Frequenza di ripetizione
 Ogni volta che il gestore deve effettuare manutenzione del DB o manipolazione dei dati.
