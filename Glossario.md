@@ -2,4 +2,5 @@
 * **Configurazione**: insieme dei componenti scelti dall'utente
 * **Gestore**: figura incaricata dal manager dell'attività che controlla e gestisce la base di dati della piattaforma
 * **Ordine**: configurazione approvata dal sistema con l'aggiunta del prezzo finale
+* **Sistema**: questo software
 * **Utente**: cliente che si accinge ad usare la piattaforma per realizzare una configurazione funzionante e che rispetti i suoi desideri
