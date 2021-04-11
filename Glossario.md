@@ -4,4 +4,4 @@
 * **Ordine**: configurazione approvata dal sistema con l'aggiunta del prezzo finale
 * **Sistema**: questo software
 * **Utente**: cliente che si accinge ad usare la piattaforma per realizzare una configurazione funzionante e che rispetti i suoi desideri
-* **Validità**: compatibilità tra i vari componenti hardware della configurazione
+* **Validità**: nel caso dell'utente, compatibilità tra i vari componenti hardware della configurazione; nel caso del gestore, la correttezza delle operazioni effettuate
