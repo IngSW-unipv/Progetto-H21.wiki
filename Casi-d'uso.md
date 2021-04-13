@@ -73,7 +73,7 @@ Ogni volta che un utente vuole accedere al servizio.
 * **Livello**: obiettivo del gestore
 * **Attore primario**: gestore
 * **Stakeholders e interessi**:
-  *  **Gestore**: aggiornare in modo semplice il DB modificando i componenti (aggiungere, rimuovere, modificare)
+  *  **Gestore**: aggiornare in modo semplice il DB modificando i componenti (aggiungere, rimuovere, modificare) e creare nuove configurazioni da poter selezionare
 * **Precondizioni**: il gestore accede al DB
 * **Successo**: il gestore porta a compimento tutte le modifiche da lui volute
 
