@@ -42,7 +42,7 @@ Ogni volta che un utente vuole accedere al servizio.
 * **Livello**: obiettivo dell'utente
 * **Attore primario**: utente
 * **Stakeholders e interessi**:
-  *  **Utente**: selezionare un PC preassemblato che soddisfi le sue esigenze e spendendo il meno possibile
+  *  **Utente**: selezionare un PC preassemblato che soddisfi le sue esigenze di utilizzo e di budget
 * **Precondizioni**: l’utente accede al sito
 * **Successo**: l’utente seleziona il miglior PC secondo le sue preferenze di budget e di utilizzo con la possibilità di fare modifiche
 
