@@ -1,1 +1,1 @@
-![Screenshot](Immagini/Modello di dominio/ClassDiagram.jpeg)
+![Screenshot](Immagini/Modello di dominio/ClassDiagram.jpg)
