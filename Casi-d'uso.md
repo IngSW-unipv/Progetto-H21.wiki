@@ -9,21 +9,27 @@
 * **Successo**: l’utente assembla il PC da lui desiderato in modo efficiente, facile e veloce
 
 ## Scenario di successo principale
-1. L’utente sceglie il tipo di processore (AMD, Intel)
-2. L’utente seleziona la CPU disponibile; da questo momento in avanti, il software aggiornerà il prezzo totale dopo ogni scelta
-3. L’utente seleziona il case
-4. L’utente seleziona la scheda madre
-5. L’utente seleziona i banchi di RAM
-6. L’utente seleziona le schede grafiche
-7. L’utente seleziona il tipo di storage (massimo 2)
-8. L’utente seleziona il tipo di CPU cooler
-9. L’utente seleziona l’alimentatore
-10. L’utente seleziona il sistema operativo da installare
-11. L’utente conferma le scelte effettuate
-12. Il software verifica la compatibilità tra i componenti scelti
-13. Il software convalida la configurazione scelta e mostra il prezzo finale
+N.B. Dopo ognuna delle selezioni, il software aggiorna in automatico la lista dei componenti compatibili
+1. L’utente seleziona il case
+2. L’utente seleziona il tipo di CPU (AMD o Intel); da questo momento in avanti, il software aggiornerà il prezzo totale e il consumo energetico totale dopo ogni scelta
+3. L’utente seleziona la scheda madre
+4. L’utente seleziona i banchi di RAM
+5. L’utente seleziona la scheda grafica
+6. L’utente seleziona il tipo di storage
+7. L’utente seleziona il tipo di CPU cooler
+8. L’utente seleziona l’alimentatore
+9. L’utente conferma le scelte effettuate
+10. Il software verifica che il consumo energetico totale sia inferiore del 20% rispetto a quello dell'alimentatore
+11. Il software convalida la configurazione scelta e mostra il prezzo finale
 
 ## Scenari alternativi
+### Modifica di un componente
+Può succedere che l'utente decida di cambiare uno o più dei componenti scelti. In tal caso:
+1. L'utente rimuove il componente che non gradisce
+2. L'utente seleziona il componente sostitutivo
+3. Il sistema aggiorna la lista dei componenti compatibili
+4. L'utente procede con la selezione degli altri componenti, seguendo l'ordine dello scenario di successo principale
+
 ### Configurazione non compatibile
 Alla fine della scelta, il software segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
 
@@ -38,25 +44,23 @@ Ogni volta che un utente vuole accedere al servizio.
 
 # Caso d'uso 2: scelta di un PC preassemblato
 
-* **Scopo**: scelta di un PC preassemblato con possibilità di modifica dei componenti
+* **Scopo**: scelta di un PC preassemblato
 * **Livello**: obiettivo dell'utente
 * **Attore primario**: utente
 * **Stakeholders e interessi**:
   *  **Utente**: selezionare un PC preassemblato che soddisfi le sue esigenze di utilizzo e di budget
 * **Precondizioni**: l’utente accede al sito
-* **Successo**: l’utente seleziona il miglior PC secondo le sue preferenze di budget e di utilizzo con la possibilità di fare modifiche
+* **Successo**: l’utente seleziona il miglior PC secondo le sue preferenze di budget e di utilizzo
 
 ## Scenario di successo principale
 
 1. L’utente indica il budget
 2. L’utente indica l’utilizzo finale del PC (casa, workstation, gaming)
-3. L’algoritmo seleziona le migliori configurazioni disponibili
-4. Il software visualizza le migliori scelte
-5. L’utente sceglie la configurazione che preferisce
+3. Il software mostra a video le configurazioni che soddisfano i requisiti dell'utente
+4. L’utente sceglie la configurazione che preferisce
 
 ## Scenari alternativi
-### Utente che decide di modificare la configurazione
-Il sistema controlla e conferma la validità della configurazione. In caso di incongruenze nel setup, questo suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
+Non sono previsti scenari alternativi
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
@@ -78,16 +82,18 @@ Ogni volta che un utente vuole accedere al servizio.
 * **Successo**: il gestore porta a compimento tutte le modifiche da lui volute
 
 ## Scenario di successo principale
-
-1. Il gestore accede all'area riservata
-2. Il gestore inserisce le proprie credenziali
-3. Il gestore inserisce le modifiche
+1. Il gestore inserisce le proprie credenziali
+2. Il gestore accede all'area _prodotti_ del sistema (non accessibile dall'esterno)
+3. Il gestore effettua le modifiche (N.B. quando si cancella un componente, vengono cancellati anche i preassemblati che lo utilizzano)
 4. Il software del DB controlla la validità
 5. Le modifiche sono accettate ed eseguite
 
 ## Scenari alternativi
 ### Problemi con le operazioni
 In caso di problemi, il software segnala la presenza di malfunzionamenti
+
+### Modifiche non valide
+In caso di modifiche che violano i vincoli d'integrità, il software del DB segnalerà al gestore le modifiche da effettuare per rispettarli
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
