@@ -39,3 +39,4 @@ Realizzazione di un sistema per la configurazione di computer assemblati. L’ut
 * Il consumo energetico totale dei componenti deve essere del 20% inferiore rispetto alla potenza dell’alimentatore
 
 ## Requisiti esterni
+Non sono per il momento previsti requisiti esterni
