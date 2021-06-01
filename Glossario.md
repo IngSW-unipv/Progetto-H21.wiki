@@ -1,6 +1,7 @@
+* **Admin**: figura incaricata dal manager dell'attività che controlla e gestisce la base di dati della piattaforma
 * **Algoritmo**: parte del software che è in grado di selezionare, partendo da alcuni dati inseriti dall'utente, una configurazione
 * **Configurazione**: insieme di componenti hardware
-* **Gestore**: figura incaricata dal manager dell'attività che controlla e gestisce la base di dati della piattaforma
+* **Gestore**: vedi **Admin**
 * **Ordine**: configurazione approvata dal sistema con l'aggiunta del prezzo finale
 * **Sistema**: questo software
 * **Utente**: cliente che si accinge ad usare la piattaforma per realizzare una configurazione funzionante e che rispetti i suoi desideri
