@@ -1,9 +1,9 @@
 # Requisiti funzionali
 ## Requisiti utente
 * L’utente potrà scegliere tra “PC preassemblati” e “Assembla il tuo PC”:
-** nel primo caso, l’utente visualizzerà le configurazioni disponibili: queste potranno essere filtrate attraverso l’indicazione di budget e/o utilizzo finale del PC, in modo tale da adempiere ai gusti e bisogni dell’utente
-** nel secondo caso, l’utente selezionerà i componenti del PC che preferisce, al fine di ottenere una configurazione ottimale; alternativamente, può far selezionare automaticamente alcuni o tutti i componenti al sistema
-* Sempre nel secondo caso, una volta che l’utente avrà completato la configurazione del suo PC, il sistema verificherà la compatibilità dei vari componenti
+> * nel primo caso, l’utente visualizzerà le configurazioni disponibili: queste potranno essere filtrate attraverso l’indicazione di budget e/o utilizzo finale del PC, in modo tale da adempiere ai gusti e bisogni dell’utente
+> * nel secondo caso, l’utente selezionerà i componenti del PC che preferisce, al fine di ottenere una configurazione ottimale; alternativamente, può far selezionare automaticamente alcuni o tutti i componenti al sistema
+> * Sempre nel secondo caso, una volta che l’utente avrà completato la configurazione del suo PC, il sistema verificherà la compatibilità dei vari componenti
 * L’admin potrà modificare, aggiungere ed eliminare i componenti presenti sul sito, con il prerequisito che effettui il login
 
 ## Requisiti di sistema 
@@ -11,9 +11,9 @@
 * I dati sensibili non dovranno essere memorizzati
 * Nella sezione “PC preassemblato”, l’utente potrà filtrare i risultati indicando, tramite l'apposita casella, il budget e/o l'utilizzo finale del PC
 * Nella sezione “Assembla il tuo PC”, l’utente dovrà selezionare in sequenza: case, CPU, scheda madre, RAM, GPU, storage, CPU cooler e alimentatore; alla selezione di un nuovo componente, il sistema aggiornerà la compatibilità della configurazione scelta nella medesima sezione:
-** quando l'utente vorrà selezionare un nuovo componente, dovrà essere visualizzata una pagina con tutti i componenti del tipo selezionato dall'utente
-** quando l'utente avrà selezionato il componente, tale selezione dovrà essere memorizzata e dovrà essere visualizzata una pagina con l'elenco aggiornato di tutte le scelte effettuate
-** se si sceglie di completare automaticamente la configurazione, dovrà esserne generata una che rispetti i vincoli di compatibilità e che consumi almeno il 20% in meno dell'energia dell'alimentatore selezionato
+> * quando l'utente vorrà selezionare un nuovo componente, dovrà essere visualizzata una pagina con tutti i componenti del tipo selezionato dall'utente
+> * quando l'utente avrà selezionato il componente, tale selezione dovrà essere memorizzata e dovrà essere visualizzata una pagina con l'elenco aggiornato di tutte le scelte effettuate
+> * se si sceglie di completare automaticamente la configurazione, dovrà esserne generata una che rispetti i vincoli di compatibilità e che consumi almeno il 20% in meno dell'energia dell'alimentatore selezionato
 
 # Requisiti non funzionali
 ## Requisiti del prodotto
@@ -24,10 +24,10 @@ Realizzazione di un sistema per la configurazione di computer assemblati. L’ut
 * configurazione automatica con ottimizzazione dei costi, delle prestazioni, etc. 
 * interfaccia per la definizione dei vincoli 
 * applicazione web: 
-** in lingua italiana
-** intuitiva e di facile navigazione
-** design minimale in questa versione
-** filtri per la semplificazione della visualizzazione dei prodotti
+> * in lingua italiana
+> * intuitiva e di facile navigazione
+> * design minimale in questa versione
+> * filtri per la semplificazione della visualizzazione dei prodotti
 
 ## Requisiti organizzativi
 * Il progetto verrà realizzato in linguaggio Java per il lato back-end
