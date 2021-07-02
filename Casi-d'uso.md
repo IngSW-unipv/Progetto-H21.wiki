@@ -30,8 +30,12 @@ Può succedere che l'utente decida di cambiare uno o più dei componenti scelti.
 3. Il sistema aggiorna la lista dei componenti compatibili
 4. L'utente procede con la selezione degli altri componenti, seguendo l'ordine dello scenario di successo principale
 
+### Completamento automatico della configurazione
+Il sistema sceglierà automaticamente dei componenti, seguendo i vincoli di compatibilità. Si può generare un'intera configurazione oppure si può completare una configurazione con componenti già selezionati dall'utente.
+
 ### Configurazione non compatibile
 Alla fine della scelta, il software segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
+In particolare, il sistema segnalerà all'utente se il consumo energetico totale del sistema eccede l'80% della potenza dell'alimentatore
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
@@ -77,7 +81,7 @@ Ogni volta che un utente vuole accedere al servizio.
 * **Livello**: obiettivo del gestore
 * **Attore primario**: gestore
 * **Stakeholders e interessi**:
-  *  **Gestore**: aggiornare in modo semplice il DB modificando i componenti (aggiungere, rimuovere, modificare) e creare nuove configurazioni da poter selezionare
+  *  **Gestore**: aggiornare il DB aggiungendo, rimuovendo o modificando i componenti, creando nuove configurazioni da poter selezionare e aggiungendo nuovi vincoli di compatibilità
 * **Precondizioni**: il gestore accede al DB
 * **Successo**: il gestore porta a compimento tutte le modifiche da lui volute
 
@@ -89,11 +93,14 @@ Ogni volta che un utente vuole accedere al servizio.
 5. Le modifiche sono accettate ed eseguite
 
 ## Scenari alternativi
+### Credenziali errate
+Nel caso in cui l'admin inserisca delle credenziali errate (username e/o password), il sistema lo inviterà a reinserirle finché non verranno inserite quelle corrette.
+
 ### Problemi con le operazioni
-In caso di problemi, il software segnala la presenza di malfunzionamenti
+In caso di problemi, il software segnala la presenza di malfunzionamenti.
 
 ### Modifiche non valide
-In caso di modifiche che violano i vincoli d'integrità, il software del DB segnalerà al gestore le modifiche da effettuare per rispettarli
+In caso di modifiche che violano i vincoli d'integrità, il software del DB segnalerà al gestore le modifiche da effettuare per rispettarli mediante la console del browser.
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
