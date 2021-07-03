@@ -8,4 +8,4 @@
 ## API Layer
 ![API Layer](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/API_Layer.jpg)
 # ER Model of Database
-![Database]
+![Database](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/ERA%20DB.jpg)
