@@ -11,7 +11,7 @@
 ## Scenario di successo principale
 N.B. Dopo ognuna delle selezioni, il software aggiorna in automatico la lista dei componenti compatibili
 1. L’utente seleziona il case
-2. L’utente seleziona il tipo di CPU (AMD o Intel); da questo momento in avanti, il software aggiornerà il prezzo totale e il consumo energetico totale dopo ogni scelta
+2. L’utente seleziona il tipo di CPU (AMD o Intel); da questo momento in avanti, il software aggiornerà il prezzo totale e il consumo energetico totale dei varie componenti dopo ogni scelta
 3. L’utente seleziona la scheda madre
 4. L’utente seleziona i banchi di RAM
 5. L’utente seleziona la scheda grafica
