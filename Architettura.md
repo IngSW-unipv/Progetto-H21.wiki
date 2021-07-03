@@ -1,3 +1,12 @@
 # Architettura Client-Server
 ## Flusso nel dominio dello spazio
 ![Architecture](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
+## Flusso e interazione client-server di alcuni algoritmi importanti
+### Creazione Ready Setup con caricamento immagine
+![createReadySetup](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
+### Login e operazioni dell'admin sotto autenticazione
+![Login](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
+### Autocomplete e modello matematico per compatibilità
+![Autocomplete](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
+
+
