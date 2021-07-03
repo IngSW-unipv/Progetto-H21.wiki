@@ -3,7 +3,7 @@
 ![Architecture](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
 ## Flusso e interazione client-server di alcuni algoritmi importanti
 ### Creazione Ready Setup con caricamento immagine
-![createReadySetup](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
+![createReadySetup](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/creazione%20ready%20setup.jpg)
 ### Login e operazioni dell'admin sotto autenticazione
 ![Login](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
 ### Autocomplete e modello matematico per compatibilità
