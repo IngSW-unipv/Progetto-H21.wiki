@@ -7,6 +7,6 @@
 ### Login e operazioni dell'admin sotto autenticazione
 ![Login](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/login_authenticationOperations.jpg)
 ### Autocomplete e modello matematico per compatibilità
-![Autocomplete](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/sequence%20diagram%20Architecture.png)
+![Autocomplete](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/stateMachine_autocomplete.pdf)
 
 
