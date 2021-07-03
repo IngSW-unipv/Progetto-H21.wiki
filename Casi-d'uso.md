@@ -20,7 +20,7 @@ N.B. Dopo ognuna delle selezioni, il software aggiorna in automatico la lista de
 8. L’utente seleziona l’alimentatore
 9. L’utente conferma le scelte effettuate
 10. Il software verifica che il consumo energetico totale sia inferiore del 20% rispetto a quello dell'alimentatore
-11. Il software convalida la configurazione scelta e mostra il prezzo finale
+11. Il software convalida la configurazione scelta, mostra il prezzo finale e chiede conferma all'utente mediante un dialog box
 
 ## Scenari alternativi
 ### Modifica di un componente
