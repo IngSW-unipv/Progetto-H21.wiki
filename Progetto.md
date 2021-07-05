@@ -1,4 +1,4 @@
-# Class Diagram Diveded By Layer
+# Class Diagram Divided By Layer
 ## Model Layer
 ![Model Layer](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/Model_Layer.jpg)
 ## DTO Layer
