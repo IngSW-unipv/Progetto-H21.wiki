@@ -33,7 +33,6 @@ Realizzazione di un sistema per la configurazione di computer assemblati. L’ut
 
 ## Requisiti organizzativi
 * Il progetto verrà realizzato in linguaggio Java per il lato back-end
-* Il progetto sarà ospitato su server Heroku
 * Verrà utilizzato MySQL per la memorizzazione dei dati: il database sarà automaticamente generato tramite Hibernate (il linguaggio con cui verranno eseguite le interrogazioni nel sorgente sarà HQL)
 * Verrà utilizzato il framework Spring Boot per la progettazione del back-end e delle API
 * Verrà utilizzato il tool Postman per eseguire building e interrogazioni sulle API;  la documentazione relativa alle API verrà invece prodotta tramite editor Swagger    
