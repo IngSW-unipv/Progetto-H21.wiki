@@ -40,7 +40,6 @@ Realizzazione di un sistema per la configurazione di computer assemblati. L’ut
 * La pagina web sarà utilizzabile contemporaneamente da più utenti attraverso l'uso del browser Google Chrome, su localhost:4200
 
 ## Requisiti di dominio
-* Verrà usato l'euro per indicare il prezzo di ogni componente e prodotto finito
 * Il consumo energetico totale dei componenti deve essere del 20% inferiore rispetto alla potenza dell’alimentatore
 
 ## Requisiti esterni
