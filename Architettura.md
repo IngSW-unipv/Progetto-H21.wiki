@@ -6,7 +6,10 @@
 ![createReadySetup](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/creazione%20ready%20setup.jpg)
 ### Login e operazioni dell'admin sotto autenticazione
 ![Login](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/login_authenticationOperations.jpg)
+### Flusso del logout e scadenza sessione
+![Logout](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/Flusso_logOut.jpeg)
 ### Autocomplete e modello matematico per compatibilità
 ![Autocomplete](https://github.com/IngSW-unipv/Progetto-H21/blob/main/ProjectDocumentation/stateMachine_autocomplete.pdf)
+
 
 
