@@ -5,3 +5,4 @@
 * **Sistema**: questo software.
 * **Utente**: persona che si accinge ad usare la piattaforma per realizzare una configurazione funzionante e che rispetti i suoi desideri.
 * **Validità**: nel caso dell'utente, compatibilità tra i vari componenti hardware della configurazione.
+* **Vincolo**: restrizione sulla scelta dei componenti dovuta alla presenza di altri componenti non compatibili.
