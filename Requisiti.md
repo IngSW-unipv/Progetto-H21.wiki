@@ -10,6 +10,7 @@
 ## Requisiti di sistema 
 * L’admin avrà bisogno di un nome utente e di una password per poter accedere al sito per poter modificare, aggiungere ed eliminare i componenti, le configurazioni preassemblate, le famiglie di componenti e i vincoli di compatibilità
 * I dati sensibili non dovranno essere memorizzati
+* Nella sezione “PC preassemblati”, il sistema dovrà indicare utilizzo finale e prezzo totale della configurazione
 * Nella sezione “Assembla il tuo PC”, l’utente dovrà selezionare in sequenza: case, CPU, scheda madre, RAM, GPU, storage, CPU cooler e alimentatore; alla selezione di un nuovo componente, il sistema aggiornerà la compatibilità della configurazione scelta nella medesima sezione:
   * quando l'utente vorrà selezionare un nuovo componente, dovrà essere visualizzata una pagina con tutti i componenti del tipo selezionato dall'utente
   * quando l'utente avrà selezionato il componente, tale selezione dovrà essere memorizzata e dovrà essere visualizzata una pagina con l'elenco aggiornato di tutte le scelte effettuate
