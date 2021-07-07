@@ -35,11 +35,11 @@ Il sistema sceglierà automaticamente dei componenti, seguendo i vincoli di comp
 
 ### Configurazione non compatibile
 Alla fine della scelta, il software segnala delle incongruenze nel setup e suggerisce delle possibili modifiche. Finché il setup non sarà idoneo, non sarà possibile procedere alla conferma dell'ordine.
-In particolare, il sistema segnalerà all'utente se il consumo energetico totale del sistema eccede l'80% della potenza dell'alimentatore
+In particolare, il sistema segnalerà all'utente se il consumo energetico totale del sistema eccede l'80% della potenza dell'alimentatore.
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
-La piattaforma deve essere accessibile dai moderni browser.
+La piattaforma deve essere accessibile da Google Chrome.
 
 ## Frequenza di ripetizione
 Ogni volta che un utente vuole accedere al servizio.
@@ -63,11 +63,11 @@ Ogni volta che un utente vuole accedere al servizio.
 
 ## Scenari alternativi
 ### Filtraggio delle configurazioni
-L'utente può filtrare le configurazioni in base al loro prezzo e in base all'utilizzo finale (casa, gaming, workstation). In tal caso, dopo l'applicazione di ogni filtro, la pagina si aggiornerà in automatico, mostrando le configurazioni che corrispondono ai filtri
+L'utente può filtrare le configurazioni in base al loro prezzo e in base all'utilizzo finale (casa, gaming, workstation). In tal caso, dopo l'applicazione di ogni filtro, la pagina si aggiornerà in automatico, mostrando le configurazioni che corrispondono ai filtri.
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
-La piattaforma deve essere accessibile dai moderni browser.
+La piattaforma deve essere accessibile da Google Chrome.
 
 ## Frequenza di ripetizione
 Ogni volta che un utente vuole accedere al servizio.
@@ -103,7 +103,7 @@ In caso di modifiche che violano i vincoli d'integrità, il software del DB segn
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
-La base dati dovrà essere accessibile tramite una maschera web, non accessibile dagli utenti del sito.
+La base dati dovrà essere accessibile tramite una maschera web, non accessibile dagli utenti del sito, attraverso il browser Google Chrome.
 
 ## Frequenza di ripetizione
 Ogni volta che il gestore deve effettuare manutenzione del DB o manipolazione dei dati.
