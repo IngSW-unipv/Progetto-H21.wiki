@@ -60,7 +60,7 @@ Ogni volta che un utente vuole accedere al servizio.
 2. L’utente sceglie la configurazione che preferisce
 
 ## Scenari alternativi
-* Non sono previsti scenari alternativi
+Non sono previsti scenari alternativi
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
