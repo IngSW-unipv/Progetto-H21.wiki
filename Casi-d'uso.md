@@ -60,8 +60,7 @@ Ogni volta che un utente vuole accedere al servizio.
 2. L’utente sceglie la configurazione che preferisce
 
 ## Scenari alternativi
-### Filtraggio delle configurazioni
-L'utente può filtrare le configurazioni in base al loro prezzo e in base all'utilizzo finale (casa, gaming, workstation). In tal caso, dopo l'applicazione di ogni filtro, la pagina si aggiornerà in automatico, mostrando le configurazioni che corrispondono ai filtri.
+* Non sono previsti scenari alternativi
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
