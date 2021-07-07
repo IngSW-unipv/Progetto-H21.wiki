@@ -44,8 +44,6 @@ La piattaforma deve essere accessibile da Google Chrome.
 ## Frequenza di ripetizione
 Ogni volta che un utente vuole accedere al servizio.
 
-## Varie
-
 # Caso d'uso 2: scelta di un PC preassemblato
 
 * **Scopo**: scelta di un PC preassemblato
@@ -71,8 +69,6 @@ La piattaforma deve essere accessibile da Google Chrome.
 
 ## Frequenza di ripetizione
 Ogni volta che un utente vuole accedere al servizio.
-
-## Varie
 
 # Caso d'uso 3: operazione su DB
 
@@ -108,4 +104,3 @@ La base dati dovrà essere accessibile tramite una maschera web, non accessibile
 ## Frequenza di ripetizione
 Ogni volta che il gestore deve effettuare manutenzione del DB o manipolazione dei dati.
 
-## Varie
