@@ -58,13 +58,12 @@ Ogni volta che un utente vuole accedere al servizio.
 
 ## Scenario di successo principale
 
-1. L’utente indica il budget
-2. L’utente indica l’utilizzo finale del PC (casa, workstation, gaming)
-3. Il software mostra a video le configurazioni che soddisfano i requisiti dell'utente
-4. L’utente sceglie la configurazione che preferisce
+1. Il software mostra a video tutte le configurazioni preassemblate
+2. L’utente sceglie la configurazione che preferisce
 
 ## Scenari alternativi
-Non sono previsti scenari alternativi
+### Filtraggio delle configurazioni
+L'utente può filtrare le configurazioni in base al loro prezzo e in base all'utilizzo finale (casa, gaming, workstation). In tal caso, dopo l'applicazione di ogni filtro, la pagina si aggiornerà in automatico, mostrando le configurazioni che corrispondono ai filtri
 
 ## Requisiti speciali
 ## Varianti tecnologiche e dei dati
