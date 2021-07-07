@@ -1,7 +1,7 @@
 # Requisiti funzionali
 ## Requisiti utente
 * L’utente potrà scegliere tra “PC preassemblati” e “Assembla il tuo PC”:
-  * nel primo caso, l’utente visualizzerà le configurazioni disponibili: queste potranno essere filtrate attraverso l’indicazione di budget e/o utilizzo finale del PC, in modo tale da adempiere ai gusti e bisogni dell’utente
+  * nel primo caso, l’utente visualizzerà le configurazioni disponibili: per ognuna verranno indicati budget e utilizzo finale del PC
   * nel secondo caso, l’utente selezionerà i componenti del PC che preferisce, al fine di ottenere una configurazione ottimale; alternativamente, può far selezionare automaticamente alcuni o tutti i componenti al sistema
   * Sempre nel secondo caso, una volta che l’utente avrà completato la configurazione del suo PC, il sistema verificherà la compatibilità dei vari componenti
 * L'utente dovrà essere costantemente aggiornato sul costo totale della configurazione e sul consumo energetico totale dei componenti scelti
@@ -10,7 +10,6 @@
 ## Requisiti di sistema 
 * L’admin avrà bisogno di un nome utente e di una password per poter accedere al sito per poter modificare, aggiungere ed eliminare i componenti, le configurazioni preassemblate, le famiglie di componenti e i vincoli di compatibilità
 * I dati sensibili non dovranno essere memorizzati
-* Nella sezione “PC preassemblato”, l’utente potrà filtrare i risultati indicando, tramite l'apposita casella, il budget e/o l'utilizzo finale del PC
 * Nella sezione “Assembla il tuo PC”, l’utente dovrà selezionare in sequenza: case, CPU, scheda madre, RAM, GPU, storage, CPU cooler e alimentatore; alla selezione di un nuovo componente, il sistema aggiornerà la compatibilità della configurazione scelta nella medesima sezione:
   * quando l'utente vorrà selezionare un nuovo componente, dovrà essere visualizzata una pagina con tutti i componenti del tipo selezionato dall'utente
   * quando l'utente avrà selezionato il componente, tale selezione dovrà essere memorizzata e dovrà essere visualizzata una pagina con l'elenco aggiornato di tutte le scelte effettuate
