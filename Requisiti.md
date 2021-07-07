@@ -41,6 +41,7 @@ Realizzazione di un sistema per la configurazione di computer assemblati. L’ut
 
 ## Requisiti di dominio
 * Il consumo energetico totale dei componenti deve essere del 20% inferiore rispetto alla potenza dell’alimentatore
+* I prezzi saranno espressi in dollari americani
 
 ## Requisiti esterni
 Non sono previsti requisiti esterni
